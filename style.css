@@ -1,0 +1,84 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    max-width: 900px;
+}
+
+section {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Estilo da Galeria e Dropzone */
+.gallery, .dropzone {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 300px; /* Garante altura mesmo vazia */
+    align-content: flex-start;
+}
+
+.gallery img {
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+    cursor: grab;
+    transition: transform 0.2s;
+}
+
+.gallery img:active {
+    cursor: grabbing;
+}
+
+/* Estilo específico da Dropzone (Favoritos) */
+.dropzone {
+    border: 2px dashed #ccc;
+    background-color: #fafafa;
+    border-radius: 8px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Classe ativada quando arrastamos algo sobre a zona (JS) */
+.dropzone.dragover {
+    background-color: #e3f2fd;
+    border-color: #2196f3;
+}
+
+/* Estilo das imagens dentro dos favoritos */
+.dropzone img {
+    width: 100px;
+    height: 100px;
+    border: 3px solid gold; /* Borda de destaque solicitada */
+    cursor: pointer; /* Indica que é clicável */
+    border-radius: 5px;
+}
+
+/* Feedback visual ao passar o mouse para remover */
+.dropzone img:hover {
+    opacity: 0.7;
+}
+
+.instruction {
+    text-align: center;
+    color: #888;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Drag and Drop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <section class="gallery-section">
+            <h2>Galeria Principal</h2>
+            <div class="gallery" id="main-gallery">
+                <img src="images/spider man.png" class="draggable" draggable="true" alt="Imagem 1">
+                <img src="images/omen.webp" class="draggable" draggable="true" alt="Imagem 2">
+                <img src="images/bleach.jpg" class="draggable" draggable="true" alt="Imagem 3">
+                <img src="images/akaza.webp" class="draggable" draggable="true" alt="Imagem 4">
+                <img src="images/herobrine.jpg" class="draggable" draggable="true" alt="Imagem 5">
+                <img src="images/neymar.webp" class="draggable" draggable="true" alt="Imagem 6">
+            </div>
+        </section>
+
+        <section class="favorites-section">
+            <h2>Meus Favoritos <span id="counter">(0)</span></h2>
+            <p class="instruction">Arraste as imagens para cá</p>
+            
+            <div class="dropzone" id="favorites-zone">
+                </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
